@@ -1,12 +1,11 @@
-Op maandag, dinsdag en woensdag van week 5 heb ik alle styling uitgewerkt.
+On Monday, Tuesday and Wednesday of week 5 I worked out all the styling.
 
 ## Barchart
-Ik ben begonnen met de barchart stylen. Ik wilde het kleiner en compacter maken zodat het in het design past.
+I started styling the barchart. I wanted to make it smaller and more compact to fit into the design.
 
 
 <img width="1270" alt="Screenshot 2023-01-23 at 13 02 29" src="https://user-images.githubusercontent.com/74241562/214646763-74bb3b3a-9e05-41a3-a867-b7ccfacd11f8.png">
 
-
-## Pagina
-Voor het prototype wilde ik de drie lagen laten zien en heb ik screenshots van de desbetreffende pagina's op de website gemaakt en de "widgets 
-" hier in gebouwd. Ik heb de pagina's aan elkaar gelinkt zodat je door kunt klikken. Omdat het een screenshot is, is het niet gelukt om het netjes responsive te maken.
+## Page
+For the prototype I wanted to show the three layers and took screenshots of the relevant pages on the website and added the "widgets
+" built into this. I linked the pages together so you can click through. Since it's a screenshot, I didn't manage to make it neatly responsive.
