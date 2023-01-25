@@ -6,7 +6,7 @@ First I collected all `unitdate` tags and tried to extract the year by means of 
 ## Counting online or offline
 Then I wanted to know whether each tag was available online or not. I had already taken care of this by counting the links but I only knew the number of links and not what it belonged to. Finally, I created a new object that counts the number of times a year (eg 1801) occurs and counts whether it is online or offline.
 
-
+<img width="1270" alt="Screenshot 2023-01-23 at 13 02 29" src="https://user-images.githubusercontent.com/74241562/214646763-74bb3b3a-9e05-41a3-a867-b7ccfacd11f8.png">
 
 In the end I got an array of objects that looks like this:
 `total` has to do with how d3.js should organize the data to create a stacked barchart.
