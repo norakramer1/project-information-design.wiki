@@ -6,6 +6,8 @@ First I collected all `unitdate` tags and tried to extract the year by means of 
 ## Counting online or offline
 Then I wanted to know whether each tag was available online or not. I had already taken care of this by counting the links but I only knew the number of links and not what it belonged to. Finally, I created a new object that counts the number of times a year (eg 1801) occurs and counts whether it is online or offline.
 
+
+
 In the end I got an array of objects that looks like this:
 `total` has to do with how d3.js should organize the data to create a stacked barchart.
 
@@ -34,3 +36,7 @@ In the end I got an array of objects that looks like this:
 
 ## D3.js
 I wanted to show a stacked bartchart that dynamically shows the years and how much is available online in that year. For this, the data must be formatted differently. Stacked bar charts work in layers. Online is 1 layer and offline is 1 layer. To make the "stack", each layer needs to know where the previous one ended. for this you can use `d3.stack()` to generate an x,y and y0 key/value pair. y0 is about what position the block ends below so that the next layer can start there. When this finally came through, the barchart was quickly made.
+
+
+### D3.js axis
+The axis in this chart are also dynamic. The amount of bars shown is determined by the amount of years in the array of objects and the numbers on the y-axis are determined by the amount of total files for a year.
