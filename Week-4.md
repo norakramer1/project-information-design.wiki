@@ -31,3 +31,6 @@ Uiteindelijk kreeg ik een array van objecten die er zo uitziet:
 
 
 ```
+
+## D3.js
+Ik wilde een stacked bartchart laten zien die dynamisch de jaren laat zien en hoeveel in dat jaar online beschikbaar is. Hiervoor moet de data anders opgemaakt worden. Stacked barcharts werken in lagen. Online is 1 laag en offline is 1 laag. Om de "stack" te maken moet iedere laag weten waar de vorige is geëindigd. hiervoor kun je met `d3.stack()` een x,y en y0 key/value pair genereren. y0 gaat over welke positie het blok eronder eindigt zodat de volgende laag daar kan beginnen. Toen dit eindelijk doordrong was de barchart snel gemaakt.
