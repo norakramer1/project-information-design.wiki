@@ -1,13 +1,13 @@
-In week 4 ben ik begonnen met het maken van de stacked barchart. Hiervoor moest ik eerste de verzamelde data opschonen en klaar maken om te gebruiken in d3.js. 
+In week 4 I started making the stacked bar chart. For this I first had to clean up the collected data and prepare it for use in d3.js.
 
-## Jaren
-Eerst heb ik alle `unitdate` tags verzameld en doormiddel van een regular expression het jaar geprobeerd te extracten. Ik heb dit gedaan door over de data heen te mappen en een nieuwe array te maken die alleen 4 letters achter elkaar returned. Dit moest zo omdat datums op heel veel verschillende manieren zijn weergegeven en dit de enige manier leek om een jaartal te vinden. 
+## Years
+First I collected all `unitdate` tags and tried to extract the year by means of a regular expression. I did this by mapping over the data and creating a new array that only returned 4 letters in a row. This had to be because dates are displayed in many different ways and this seemed to be the only way to find a year.
 
-## Online of offline tellen
-Daarna wilde ik van elke tag weten of het online beschikbaar was of niet. Hier had ik al voor gezorgd door de links te tellen maar ik wist alleen het aantal links en niet waar deze bij hoorde. Uiteindelijk heb ik een nieuw object gemaakt dat de hoeveelheid keren dat een jaartal (bijv. 1801) voorkomt telt en daarvan telt of het online of offline is. 
+## Counting online or offline
+Then I wanted to know whether each tag was available online or not. I had already taken care of this by counting the links but I only knew the number of links and not what it belonged to. Finally, I created a new object that counts the number of times a year (eg 1801) occurs and counts whether it is online or offline.
 
-Uiteindelijk kreeg ik een array van objecten die er zo uitziet:
-`total` heeft te maken met hoe d3.js de data moet indelen om een stacked barchart te maken.
+In the end I got an array of objects that looks like this:
+`total` has to do with how d3.js should organize the data to create a stacked barchart.
 
 ```javascript
 
@@ -33,4 +33,4 @@ Uiteindelijk kreeg ik een array van objecten die er zo uitziet:
 ```
 
 ## D3.js
-Ik wilde een stacked bartchart laten zien die dynamisch de jaren laat zien en hoeveel in dat jaar online beschikbaar is. Hiervoor moet de data anders opgemaakt worden. Stacked barcharts werken in lagen. Online is 1 laag en offline is 1 laag. Om de "stack" te maken moet iedere laag weten waar de vorige is geëindigd. hiervoor kun je met `d3.stack()` een x,y en y0 key/value pair genereren. y0 gaat over welke positie het blok eronder eindigt zodat de volgende laag daar kan beginnen. Toen dit eindelijk doordrong was de barchart snel gemaakt.
+I wanted to show a stacked bartchart that dynamically shows the years and how much is available online in that year. For this, the data must be formatted differently. Stacked bar charts work in layers. Online is 1 layer and offline is 1 layer. To make the "stack", each layer needs to know where the previous one ended. for this you can use `d3.stack()` to generate an x,y and y0 key/value pair. y0 is about what position the block ends below so that the next layer can start there. When this finally came through, the barchart was quickly made.
